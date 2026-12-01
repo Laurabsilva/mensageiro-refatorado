@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "usuario": "Laura",
+    "texto": "Oiiiie",
+    "data": "2026-12-01T20:56:41.983Z"
+  },
+  {
+    "id": 2,
+    "usuario": "Manu",
+    "texto": "Gosto de DS",
+    "data": "2026-12-01T20:56:56.078Z"
+  },
+  {
+    "id": 3,
+    "usuario": "Aluno Teste",
+    "texto": "Minha primeira mensagem pelo MVC!",
+    "data": "2026-12-01T21:07:45.054Z"
+  }
+]
